@@ -1,0 +1,21 @@
+nav
+{
+    background:radial-gradient(circle,blue,lightblue,darkblue);
+    color:white;
+    text-align: center;
+}
+header
+{
+    background-image: url("./slider-02.jpg");
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    height: 800px;
+}
+p
+{
+    color: white;
+    font-size: xx-large;
+    text-align: center;
+}
